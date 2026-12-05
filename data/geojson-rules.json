@@ -1,0 +1,164 @@
+{
+ "read_on": "2026-11-27",
+ "doc_updated": "2026-08-17",
+ "sources": [
+  "eu-geojson-description",
+  "eu-validation-rules"
+ ],
+ "rows": [
+  {
+   "id": "file-format",
+   "says": "The file is not a plot file: a PDF, a text file or a password-protected file cannot be read as GeoJSON.",
+   "doc": "GeoJSON File Description",
+   "section": "Common GeoJSON file errors (10, 13)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "syntax",
+   "says": "The file cannot be read: a bracket, a brace, a comma or a quote mark is missing or in the wrong place.",
+   "doc": "GeoJSON File Description",
+   "section": "Common GeoJSON file errors (8)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "feature-collection",
+   "says": "The file must be one FeatureCollection: its type \"FeatureCollection\" and a list of one or more plots under \"features\".",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (FeatureCollection)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "feature",
+   "says": "Each plot must be a Feature that holds one shape under \"geometry\".",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (Feature)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "geometry-type",
+   "says": "A plot's shape must be a Point, a MultiPoint, a Polygon, a MultiPolygon or a GeometryCollection, spelled with these capitals; a LineString or a MultiLineString is not a plot.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions; Common GeoJSON file errors (5)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "multi-count",
+   "says": "A MultiPoint needs two or more points, a MultiPolygon two or more polygons and a GeometryCollection two or more shapes.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (MultiPoint, MultiPolygon, GeometryCollection)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "position",
+   "says": "Each point must be a list of two numbers or more: the longitude first, then the latitude.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (position)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "range",
+   "says": "Each longitude must be between -180 and 180 and each latitude between -90 and 90, in decimal degrees of WGS 84.",
+   "doc": "API and UI Validation Rules",
+   "section": "Geolocation invalid coordinates; GeoJSON File Description, Common GeoJSON file errors (11)",
+   "doc_updated": "2026-11-27"
+  },
+  {
+   "id": "polygon-points",
+   "says": "A polygon needs at least four points, the last one the same as the first.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (Polygon)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "polygon-closed",
+   "says": "A polygon must be closed: its last point must be the same as its first.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (Polygon); Common GeoJSON file errors (4)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "polygon-hole",
+   "says": "A polygon with a hole in it (a second ring of points) is not taken; two half shapes side by side can draw the same land.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (Important note); Common GeoJSON file errors (3, 15)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "polygon-crossing",
+   "says": "A polygon's sides must not cross or run over each other, as in a figure eight or a side folded back.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (Important note); Common GeoJSON file errors (1, 2)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "straight-line",
+   "says": "A polygon's points must not all lie on one straight line: they must enclose some land.",
+   "doc": "GeoJSON File Description",
+   "section": "Common GeoJSON file errors (6)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "duplicate-point",
+   "says": "Two points of one shape are the same once each number is cut to 6 decimal places, as the EU's system cuts them.",
+   "doc": "GeoJSON File Description",
+   "section": "Important notes (6 decimal places); Common GeoJSON file errors (7)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "property-name",
+   "says": "A property must be spelled exactly as the EU writes it: ProducerName, ProducerCountry, ProductionPlace, Area (\"productionplace\" is not read).",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (properties); Common GeoJSON file errors (9)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "area-number",
+   "says": "Area must be written as a number (3), never in quote marks (\"3\"): in quote marks it is read as 0.",
+   "doc": "GeoJSON File Description",
+   "section": "Common GeoJSON file errors (14)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "area-point-max",
+   "says": "A point's area may be at most 4 hectares unless the commodity is cattle.",
+   "doc": "API and UI Validation Rules",
+   "section": "Geolocation area for point",
+   "doc_updated": "2026-11-27"
+  },
+  {
+   "id": "area-min",
+   "says": "A point's area, when it is given, must be at least 0.0001 hectares.",
+   "doc": "API and UI Validation Rules",
+   "section": "Geolocation area for point",
+   "doc_updated": "2026-11-27"
+  },
+  {
+   "id": "producer-country",
+   "says": "ProducerCountry must be a country's two-letter ISO code, such as BR or CI.",
+   "doc": "GeoJSON File Description",
+   "section": "Definitions (ProducerCountry); Common GeoJSON file errors (12)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "producer-country-each",
+   "says": "In a file of several producers (Type II), every plot must carry its ProducerCountry.",
+   "doc": "GeoJSON File Description",
+   "section": "File Variants Description (Type II)",
+   "doc_updated": "2026-08-17"
+  },
+  {
+   "id": "producers-max",
+   "says": "The EU takes at most 1,000 producers for one commodity in one statement.",
+   "doc": "API and UI Validation Rules",
+   "section": "Geolocation Producers information",
+   "doc_updated": "2026-11-27"
+  },
+  {
+   "id": "file-size",
+   "says": "The EU takes at most 25 MB of plot files for one statement, all its files together.",
+   "doc": "API and UI Validation Rules",
+   "section": "Geolocation data size; GeoJSON File Description, Common GeoJSON file errors (16)",
+   "doc_updated": "2026-11-27"
+  }
+ ]
+}

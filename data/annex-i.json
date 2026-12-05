@@ -1,0 +1,990 @@
+{
+ "version": 1,
+ "read_on": "2026-11-26",
+ "consolidated_on": "2026-09-18",
+ "sources": [
+  "eurlex-eudr-consolidated",
+  "eurlex-delegated-2026-2102",
+  "eurlex-regulation-2025-2650",
+  "ec-eudr-page",
+  "eurlex-legal-notice"
+ ],
+ "dates": [
+  {
+   "day": "2026-12-30",
+   "says": "Large & medium-sized operators and traders",
+   "source": "ec-eudr-page"
+  },
+  {
+   "day": "2027-06-30",
+   "says": "Date of application for micro & small enterprises (SMEs)",
+   "source": "ec-eudr-page"
+  },
+  {
+   "day": "2027-12-30",
+   "says": "Newly added products (as specified in Delegated Act) come into scope",
+   "source": "ec-eudr-page"
+  }
+ ],
+ "rows": [
+  {
+   "code": "0102",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Live cattle",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "0201",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Meat of cattle, fresh or chilled",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "0202",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Meat of cattle, frozen",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "020610",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Edible offal of cattle, fresh or chilled",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "02062100",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Frozen cattle tongues",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "020622",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Edible cattle livers, frozen",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "020629",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Edible cattle offal (excluding tongues and livers), frozen",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "160250",
+   "ex": true,
+   "commodity": "cattle",
+   "description": "Other prepared or preserved meat, meat offal, blood, of cattle",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1801",
+   "ex": false,
+   "commodity": "cocoa",
+   "description": "Cocoa beans, whole or broken, raw or roasted",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1802",
+   "ex": false,
+   "commodity": "cocoa",
+   "description": "Cocoa shells, husks, skins and other cocoa waste",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1803",
+   "ex": false,
+   "commodity": "cocoa",
+   "description": "Cocoa paste, whether or not defatted",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1804",
+   "ex": false,
+   "commodity": "cocoa",
+   "description": "Cocoa butter, fat and oil",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1805",
+   "ex": false,
+   "commodity": "cocoa",
+   "description": "Cocoa powder, not containing added sugar or other sweetening matter",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1806",
+   "ex": false,
+   "commodity": "cocoa",
+   "description": "Chocolate and other food preparations containing cocoa",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "0901",
+   "ex": false,
+   "commodity": "coffee",
+   "description": "Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "21011100",
+   "ex": false,
+   "commodity": "coffee",
+   "description": "Extracts, essences, and concentrates of coffee",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "12071000",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Palm nuts and kernels",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1511",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Palm oil and its fractions, whether or not refined, but not chemically modified",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "151321",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Crude palm kernel and babassu oil and fractions thereof, whether or not refined, but not chemically modified",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "151329",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Palm kernel and babassu oil and their fractions, whether or not refined, other than crude oil, but not chemically modified",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "151620",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Palm, palm kernel and babassu oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or elaidinised, whether or not refined, but not further prepared",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC of the European Parliament and of the Council, Regulation (EC) No 726/2004 of the European parliament and of the Council, or Regulation (EU) 2019/6 of the European Parliament and of the Council"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "151800",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Palm, palm kernel and babassu oils and their fractions boiled, oxidised, dehydrated, sulphurised, blown, polymerised by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 1516; inedible mixtures or preparations of animal, vegetable or microbial fats or oils or of fractions of different fats or oils of this chapter, that contain or have been made using oil palm",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "152000",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Crude glycerol, glycerol waters and lyes that have been produced using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "23066000",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Oilcake and other solid residues of palm nuts or kernels, whether or not ground or in the form of pellets, resulting from the extraction of palm nut or kernel fats or oils",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "290516",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Octanol (octyl alcohol) and isomers thereof, that have been synthesized using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "29051700",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) and octadecan-1-ol (stearyl alcohol), that have been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "29051900",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Other saturated monohydric alcohols, not elsewhere specified or included, that have synthesized using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "290545",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Glycerol, with a purity of 95 % or more (calculated on the weight of the dry product), that has been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "291539",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Esters of acetic acid, other than ethyl acetate, vinyl acetate, n-butyl acetate and dinoseb (ISO) acetate, that have been synthesized using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "291570",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Palmitic acid, stearic acid, their salts and esters that have been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "291590",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Saturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, other than formic acid, its salts and esters, acetic acid and its salts; acetic anhydride, esters of acetic acid, mono-, di- or trichloroacetic acids, their salts and esters, propionic acid, its salts and esters that have been synthesized using oil palm, butanoic acids, pentanoic acids, their salts and esters and palmitic acid, stearic acid, their salts and esters, that have been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "291615",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Oleic, linoleic, linolenic acids, their salts and esters that have been synthesized using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "29161910",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Undecenoic acids, its salts and esters that have been synthesized using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "292119",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Acyclic monoamines and their derivatives; salts thereof, other than methylamine, di- or trimethylamine and their salts, 2-(N,N-dimethylamino)ethylchloride hydrochloride, 2-(N,N-diethylamino)ethylchloride hydrochloride and 2-(N,N-diisopropylamino)ethylchloride hydrochloride, that have been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "29239000",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Quaternary ammonium salts and hydroxides, other than choline and its salts, tetraethylammonium perfluorooctane sulphonate and didecyldimethylammonium perfluorooctane sulphonate, that have been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "29241900",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Acyclic amides, carbamates and their salts, other than meprobamate (INN), fluoroacetamide (ISO), monocrotophos (ISO) and phosphamidon (ISO), that have been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "34011100",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Soap in the form of bars, cakes, moulded pieces or shapes for toilet use (including medicated products), that contain or have been made using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "340120",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Soap in forms other than bars, cakes, moulded pieces or shapes, that contain or have been made using oil palm",
+   "not_including": [],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "38231100",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Stearic acid, industrial that has been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "38231200",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Oleic acid, industrial that has been synthesized using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "382319",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Industrial monocarboxylic fatty acids; acid oils from refining other than stearic acid, oleic acid and tall oil fatty acids, that have been synthesized using oil palm",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "38237000",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Industrial fatty alcohols that have been synthesized using oil palm",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "382499",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Other chemical products and preparations of the chemical or allied industries (including those consisting of mixtures of natural products), not elsewhere specified or included, that contain or have been made using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "390729",
+   "ex": true,
+   "commodity": "oil palm",
+   "description": "Other polyethers in primary forms, other than bis(polyoxyethylene) methylphosphonate, that have been made using oil palm",
+   "not_including": [
+    "not including products to the extent they are used in the manufacturing of medicinal products for human or veterinary use within the scope of Directive 2001/83/EC, Regulation (EC) No 726/2004 or Regulation (EU) 2019/6"
+   ],
+   "applies_from": "2027-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4001",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4005",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Compounded rubber, unvulcanised, in primary forms or in plates, sheets or strip",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4006",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Unvulcanised rubber in other forms (e.g. rods, tubes and profile shapes) and articles (e.g. discs and rings)",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4007",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Vulcanised rubber thread and cord",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4008",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Plates, sheets, strips, rods and profile shapes, of vulcanised rubber other than hard rubber",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4011",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "New pneumatic tyres, of rubber",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "40129030",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Tyre treads",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4013",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Inner tubes, of rubber",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4015",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Articles of apparel and clothing accessories (including gloves, mittens and mitts), for all purposes, of vulcanised rubber other than hard rubber",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4017",
+   "ex": true,
+   "commodity": "rubber",
+   "description": "Hard rubber (e.g. ebonite) in all forms including waste and scrap; articles of hard rubber",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC",
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "12019000",
+   "ex": false,
+   "commodity": "soya",
+   "description": "Soya beans, whether or not broken: other",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "120810",
+   "ex": false,
+   "commodity": "soya",
+   "description": "Soya bean flour and meal",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "1507",
+   "ex": false,
+   "commodity": "soya",
+   "description": "Soya-bean oil and its fractions, whether or not refined, but not chemically modified",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "2304",
+   "ex": false,
+   "commodity": "soya",
+   "description": "Oilcake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of soya-bean oil",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4401",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC",
+    "not including single use packing material and packing containers used exclusively to support, protect or carry another product made available on the market or exported and presented with that product"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4402",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wood charcoal (including shell or nut charcoal), whether or not agglomerated",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4403",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4404",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Hoopwood; split poles; piles, pickets and stakes of wood, pointed but not sawn lengthwise; wooden sticks, roughly trimmed but not turned, bent or otherwise worked, suitable for the manufacture of walking sticks, umbrellas, tool handles or the like; chipwood and the like",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4405",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wood wool; wood flour",
+   "not_including": [
+    "not including single use packing material and packing containers used exclusively to support, protect or carry another product made available on the market or exported and presented with that product"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4406",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Railway or tramway sleepers (cross-ties) of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4407",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4408",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Sheets for veneering (including those obtained by slicing laminated wood), for plywood or for other similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness not exceeding 6 mm",
+   "not_including": [],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4409",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued, grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges, ends or faces, whether or not planed, sanded or end-jointed",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4410",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4411",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic substances",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4412",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Plywood, veneered panels and similar laminated wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4413",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Densified wood, in blocks, plates, strips or profile shapes",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4414",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wooden frames for paintings, photographs, mirrors or similar objects",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4415",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums of wood; pallets, box pallets and other load boards, of wood; pallet collars of wood",
+   "not_including": [
+    "not including used products and second-hand products",
+    "not including single use packing material and packing containers used exclusively to support, protect or carry another product made available on the market or exported and presented with that product",
+    "not including packing material and packing containers clearly suitable for repetitive use used exclusively to support, protect or carry another product made available on the market or exported and presented with that product from the moment they are used for such purpose and onwards"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4416",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Casks, barrels, vats, tubs and other coopers’ products and parts thereof, of wood, including staves",
+   "not_including": [
+    "not including used products and second-hand products",
+    "not including single use packing material and packing containers used exclusively to support, protect or carry another product made available on the market or exported and presented with that product",
+    "not including packing material and packing containers clearly suitable for repetitive use used exclusively to support, protect or carry another product made available on the market or exported and presented with that product from the moment they are used for such purpose and onwards"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4417",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Tools, tool bodies, tool handles, broom or brush bodies and handles, of wood; boot or shoe lasts and trees, of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4418",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Builders’ joinery and carpentry of wood, including cellular wood panels, assembled flooring panels, shingles and shakes",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4419",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Tableware and kitchenware, of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4420",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in Chapter 94",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "4421",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Other articles of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "47",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Pulp of wood",
+   "not_including": [
+    "not including used products and second-hand products",
+    "not including recovered (waste and scrap) products and products derived from recovered (waste and scrap) products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "48",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Paper and Paperboard: Articles of paper pulp, of paper or of paperboard",
+   "not_including": [
+    "not including waste as defined in Article 3, point (1), of Directive 2008/98/EC",
+    "not including used products and second-hand products",
+    "not including recovered (waste and scrap) products and products derived from recovered (waste and scrap) products",
+    "not including single use packing material and packing containers used exclusively to support, protect or carry another product made available on the market or exported and presented with that product",
+    "not including packing material and packing containers clearly suitable for repetitive use used exclusively to support, protect or carry another product made available on the market or exported and presented with that product from the moment they are used for such purpose and onwards",
+    "not including items of correspondence and marketing and information materials exclusively accompanying another product made available on the market or exported, or supplied for marketing or information purposes free of charge"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94013100",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Swivel seats with variable height adjustment, of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94014100",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Seats other than garden seats or camping equipment, convertible into beds, of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94016100",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Other seats, with wooden frames, upholstered",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94016900",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Other seats, with wooden frames, other than upholstered",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94018000",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Other seats, of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94019190",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Other parts of seats, of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "940330",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wooden furniture, and parts thereof",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "940340",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wooden furniture, and parts thereof",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "940350",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wooden furniture, and parts thereof",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "940360",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wooden furniture, and parts thereof",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "940391",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Wooden furniture, and parts thereof",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  },
+  {
+   "code": "94061000",
+   "ex": true,
+   "commodity": "wood",
+   "description": "Prefabricated buildings of wood",
+   "not_including": [
+    "not including used products and second-hand products"
+   ],
+   "applies_from": "2026-12-30",
+   "source": "eurlex-eudr-consolidated"
+  }
+ ]
+}

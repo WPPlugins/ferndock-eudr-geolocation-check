@@ -1,0 +1,13 @@
+/*
+ * Ferndock: the Annex I column of the Products list.
+ *
+ * WooCommerce gives its own columns of this list set widths that fill a screen narrower than
+ * about 1,600 px, so a column with no width of its own was left a few pixels wide, one letter
+ * a line. This one keeps room for its longest word, a 10-digit HS code. Up to 782 px WordPress
+ * shows it under the row's own "Show more details", at the width of the screen.
+ */
+@media screen and (min-width: 783px) {
+	table.wp-list-table .column-ferndock_annex {
+		width: 11ch;
+	}
+}
